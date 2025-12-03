@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+    <style>
+      .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-bottom: 30px;
+      }
+      .container > div {
+        width: 100px;
+        height: 100px;
+        margin: 4px;
+        background-color: aquamarine;
+        line-height: 90px;
+        text-align: center;
+        
+      }
+      .wraper{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-around;
+
+      }
+      .wraper > div{
+        width: 100px;
+        height: 100px;
+        margin: 4px;
+        background-color: aquamarine;
+        line-height: 90px;
+        text-align: center;
+      }
+      .box{
+        display: flex;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+        margin-top: 30px;
+        
+        align-items: center;
+        justify-content: space-around;
+      }
+      .box > div{
+        width: 100px;
+        height: 100px;
+        color: black;
+        background-color: aquamarine;
+        line-height: 90px;
+        text-align: center;
+    
+      }
+    </style>
+    <title>دوازدهم</title>
+  </head>
+  <body class="body">
+    <div class="container gray">
+      <div style="order: 4;">1</div>
+      <div style="order: 1;">2</div>
+      <div style="order: 2;">3</div>
+      <div style="order: 3;">4</div>
+    </div>
+
+    <hr>
+    <div class="wraper">
+        <div style="flex-grow: 2;">1</div>
+        <div style="flex-grow: 2;">2</div>
+        <div style="flex-grow: 2;">3</div>
+        <div style="flex-grow: 2;">4</div>
+    </div>
+
+    <hr>
+    <div class="box yellow">
+        <div style="flex-shrink: 50;">1</div>
+        <div>2</div>
+        <div style="flex-shrink: 70;">3</div>
+        <div>4</div>
+
+    </div>
+
+  </body>
+</html>

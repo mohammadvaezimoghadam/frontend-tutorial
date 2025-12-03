@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+    <title>دوازدهم</title>
+    <style>
+      .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-flow: wrap;
+        background-color: black;
+      }
+      .container > div {
+        background-color: aquamarine;
+        width: 100px;
+        height: 100px;
+        margin: 4px;
+        text-align: center;
+        line-height: 90px;
+      }
+      .wrapper {
+        display: flex;
+        padding: 24px;
+        height: 300px;
+        border: 2px solid #3cd6c7;
+        border-radius: 12px;
+        margin: 40px auto;
+        align-items: stretch;
+        justify-content: space-around;
+      }
+      .wrapper > div {
+        color: black;
+        background-color: aquamarine;
+        width: 100px;
+        margin: 4px;
+        text-align: center;
+        line-height: 90px;
+      }
+    </style>
+  </head>
+  <body class="body">
+    <div class="container">
+      <div style="flex-basis: 200px">1</div>
+      <div style="flex: 2 4">2</div>
+      <div>3</div>
+      <div>4</div>
+    </div>
+    <div class="wrapper gray">
+      <div style="align-self: flex-start">1</div>
+      <div style="align-self: center">2</div>
+      <div>3</div>
+      <div style="align-self: flex-end">4</div>
+    </div>
+  </body>
+</html>

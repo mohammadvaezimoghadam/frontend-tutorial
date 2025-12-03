@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+    <title>دوازدهم</title>
+    <style>
+      .container {
+        display: flex;
+        background-color: #f0f0f0;
+        height: 500px;
+        /* flex-wrap: wrap;; */
+        /* flex-direction: row-reverse */
+        flex-flow: wrap row;
+        /* align-items: stretch; */
+        align-items: flex-start;
+        /* align-items: flex-end; */
+        /* justify-content: center; */
+        /* align-items: baseline; */
+        /* justify-content: space-around; */
+        justify-content: space-between;
+      }
+      .container > div {
+        background-color: aquamarine;
+        width: 100px;
+        height: 100px;
+        margin: 4px;
+        text-align: center;
+        line-height: 90px;
+      }
+    </style>
+  </head>
+  <body class="body">
+    <div class="container">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+      <div>4</div>
+    </div>
+  </body>
+</html>

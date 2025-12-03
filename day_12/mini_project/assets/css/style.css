@@ -1,0 +1,158 @@
+@font-face {
+  font-family: Vazir_Medium;
+  src: url(../fonts/Vazir-Medium.woff2) format("woff2"),
+    url(../fonts/Vazir-Medium.woff) format("woff"),
+    url(../fonts/Vazir-Medium.eot) format("eot");
+
+  font-weight: 700;
+  font-style: normal;
+}
+
+*,
+body {
+  font-family: Vazir_Medium;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+li,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  /* justify-content: space-around; */
+  align-items: center;
+  height: 60px;
+}
+nav ul li {
+  margin: 0 10px;
+  font-size: 16px;
+}
+header {
+  display: flex;
+  /* flex-direction: column; */
+  max-height: 500px;
+  position: relative;
+  
+}
+header div {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  /* height: 100px; */
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  margin: 10px;
+}
+
+header div h1,h2,h3 {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 5px 0; /* به جای margin: 30px 0 0 30px; */
+  width: 100%;
+  text-align: center;
+}
+.img-res {
+  width: 100%;
+  height: auto;
+}
+.container {
+  display: flex;
+  max-width: 1200px;
+
+  margin: 50px auto;
+}
+
+.container aside {
+  flex: 25%;
+}
+.container main {
+  display: flex;
+  justify-content: space-around;
+  flex: 75%;
+  flex-wrap: wrap;
+}
+.container main > div {
+  width: 50%;
+  padding: 0;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  /* flex-basis: 200px; */
+}
+.container main > div img {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.container main > div img:hover {
+  transform: scale(0.99, 0.99);
+  border-radius: 10px;
+  overflow: hidden;
+  filter: blur(2px);
+}
+
+aside > div {
+  padding: 10px;
+  margin-bottom: 20px;
+}
+aside div p {
+  border-bottom: 1px solid #d8d6d6;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+footer {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  header div {
+    visibility: hidden;
+  }
+}
+
+.bluegray {
+  color: rgb(127, 19, 127);
+  background-color: #9492ae;
+}
+.back {
+  background-color: black;
+}
+.d-gray {
+  background-color: #9492ae;
+}
+
+.red {
+  background-color: red;
+}
+.green {
+  background-color: green;
+}
+.blue {
+  background-color: blue;
+}
+.yellow {
+  background-color: yellow;
+}
+.purple {
+  background-color: purple;
+}

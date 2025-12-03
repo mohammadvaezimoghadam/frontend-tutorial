@@ -1,0 +1,83 @@
+@font-face {
+  font-family: Vazir_Medium;
+  src: url(../fonts/Vazir-Medium.woff2) format("woff2"),
+    url(../fonts/Vazir-Medium.woff) format("woff"),
+    url(../fonts/Vazir-Medium.eot) format("eot");
+
+  font-weight: 700;
+  font-style: normal;
+}
+
+*,
+body {
+  font-family: Vazir_Medium;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  direction: rtl;
+}
+a {
+  text-decoration: none;
+}
+
+li,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wraper{
+background-color: #f0f0f0;
+}
+.blue {
+  color: #1976d2;
+  background-color: #1976d2;
+}
+.gray {
+  color: #808080;
+  background-color: #808080;
+}
+.black {
+  color: #000;
+  background-color: #000;
+}
+.white {
+  color: #fff;
+  background-color: #fff;
+}
+.red {
+  color: #ff0000;
+  background-color: #ff0000;
+}
+.green {
+  color: #00ff00;
+  background-color: #00ff00;
+}
+.yellow {
+  color: #ffff00;
+  background-color: #ffff00;
+}
+.purple {
+  color: #800080;
+  background-color: #800080;
+}
+.orange {
+  color: #ffa500;
+  background-color: #ffa500;
+}
+.pink {
+  color: #ffc0cb;
+  background-color: #ffc0cb;
+}
+.brown {
+  color: #a52a2a;
+  background-color: #a52a2a;
+}
+.lime {
+  color: #00ff00;
+  background-color: #00ff00;
+}
+
